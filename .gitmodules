@@ -1,0 +1,3 @@
+[submodule "Python-Notebooks"]
+	path = Python-Notebooks
+	url = https://github.com/rwodh/Python-Notebooks.git
